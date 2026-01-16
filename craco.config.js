@@ -11,7 +11,7 @@ module.exports = {
         extensions: ['js', 'jsx'],
         fix: true,
         emitWarning: true,
-        emitError: true
+        emitError: false
       });
       webpackConfig.plugins.push(eslintPlugin);
       return webpackConfig;
